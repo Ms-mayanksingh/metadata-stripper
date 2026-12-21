@@ -1,0 +1,22 @@
+.drop{
+    border: 2px dashed greenyellow;
+    padding: 50px;
+    text-align: center;
+    font-size: 10px;
+    color: gray;
+    margin-top: 10px;
+    background-color: antiquewhite;
+}
+.drop.drag-over{
+    border: 2px dashed black;
+    color: black;
+    background-color: lightgray;
+}
+.preview{
+    margin-top: 10px;
+    max-width: 400px;
+    max-height: 400px;
+}
+.hidden{
+    display: none;
+}

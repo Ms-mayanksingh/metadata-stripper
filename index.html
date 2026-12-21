@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Metadata Stripper</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/exifr/dist/full.umd.js"></script>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Metadata Stripper</h1>
+    <input type="file" class="js-file-input" onchange="handleFileChange();">
+    <div class="js-drop drop">DRAG AND DROP HERE</div>
+    <div class="js-file-info"></div>
+    <img class="js-image preview">
+    <canvas class="js-canvas preview"></canvas>
+    <div class="js-dimensions"></div>
+    <button onclick="stripMetadata();">Strip metadata</button>
+    <div class="js-compare"></div>
+    <a class="js-download hidden">Download</a>
+    <ul class="js-exif"></ul>
+  </body>
+</html>
