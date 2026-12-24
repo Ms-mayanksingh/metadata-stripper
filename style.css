@@ -1,11 +1,23 @@
+body{
+    background-color: rgb(6, 31, 0);
+    color: white;
+    font-family: courier;
+    font-size: 20px;
+}
+.heading{
+    color: yellowgreen;
+    text-align: center;
+    font-family: courier;
+    font-size: 40px;
+}
 .drop{
-    border: 2px dashed greenyellow;
-    padding: 50px;
+    border: 2px dashed yellowgreen;
+    padding: 70px;
     text-align: center;
     font-size: 10px;
     color: gray;
     margin-top: 10px;
-    background-color: antiquewhite;
+    background-color: rgb(226, 255, 201);
 }
 .drop.drag-over{
     border: 2px dashed black;
@@ -19,4 +31,37 @@
 }
 .hidden{
     display: none;
+}
+
+.input{
+    background-color: lightgreen;
+    color: black;
+    width: 99%;
+    padding: 10px;
+}
+
+.input::file-selector-button {
+    background-color: green;
+    color: white    ;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    margin-right: 12px;
+}
+
+.download{
+    color: yellowgreen;
+    border: none;
+    cursor: pointer;
+}
+.download:hover{
+    color: purple;
+}
+.stripButton{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    margin-right: 12px;
 }
